@@ -28,22 +28,28 @@
         <figcaption>Вал и шкив · снимок нативной проверки сборки в КОМПАС-3D</figcaption>
       </figure>
     </section>
+    <section id="roadmap" class="section">
+      <h2>Карта релизов</h2>
+      <p class="intro">Этапы сгруппированы по готовности. Даты запланированных релизов пока не назначены.</p>
+      <figure class="roadmap-art">
+        <a href="assets/roadmap-ru.png" aria-label="Увеличить карту разработки"><img src="assets/roadmap-ru.png" alt="Четыре этапа KADR: Preview, полный цикл КОМПАС, универсальное построение и KADR Studio" width="1400" height="920" loading="lazy"></a>
+      </figure>
+      <details class="roadmap-text">
+        <summary>Подробности этапов</summary>
+        <ol class="timeline">
+        <li><span class="phase">Выпущено</span><div><h3>Preview · декабрь 2026</h3><p>Бесплатная сборка Windows. Проверили запуск из ZIP, предпросмотр параметров вала, отмену и хранение ревизий в автотестах.</p></div></li>
+        <li><span class="phase">Следующий этап</span><div><h3>Стабильный CAD-цикл</h3><p>Исправить разбор размеров отверстий. Проверить на реальном КОМПАС цепочку от команды и M3D до CDW и повторного открытия.</p></div></li>
+        <li><span class="phase">Запланировано</span><div><h3>Универсальное построение</h3><p>Исполнять последовательности эскизов, выдавливаний, вырезов и фасок. Контрольный пример — сложная деталь с редактируемым деревом.</p></div></li>
+        <li><span class="phase">Цель</span><div><h3>KADR Studio</h3><p>Связать чтение чертежей, проверку размеров, вложенные сборки, спецификации и взрыв-схемы. Долгосрочный демонстрационный проект — двигатель V6.</p></div></li>
+        </ol>
+      </details>
+    </section>
     <section id="features" class="section">
       <h2>От первых размеров до сборки</h2>
       <div class="gallery">
         <figure><a href="assets/shaft-reference.png"><img src="assets/shaft-reference.png" alt="Схема трёх ступеней вала с диаметрами 30, 45, 25 мм и общей длиной 135 мм" loading="lazy" width="1100" height="480"></a><figcaption><h3>Ступенчатый вал</h3><p>Контрольное задание на разбор размеров. KADR показывает параметры и ждёт подтверждения построения.</p></figcaption></figure>
         <figure><a href="assets/kadr-ocr-real.png"><img src="assets/kadr-ocr-real.png" alt="Окно KADR с частичным распознаванием чертежа полумуфты" loading="lazy"></a><figcaption><h3>Чтение полумуфты</h3><p>Эксперимент OCR на чертеже 371.051.003. В публичной Preview встроенного OCR и импорта PDF нет.</p></figcaption></figure>
       </div>
-    </section>
-    <section id="roadmap" class="section">
-      <h2>Карта релизов</h2>
-      <p class="intro">Этапы сгруппированы по готовности. Даты запланированных релизов пока не назначены.</p>
-      <ol class="timeline">
-        <li><span class="phase">Выпущено</span><div><h3>Preview · декабрь 2026</h3><p>Бесплатная сборка Windows. Проверили запуск из ZIP, предпросмотр параметров вала, отмену и хранение ревизий в автотестах.</p></div></li>
-        <li><span class="phase">Следующий этап</span><div><h3>Стабильный CAD-цикл</h3><p>Исправить разбор размеров отверстий. Проверить на реальном КОМПАС цепочку от команды и M3D до CDW и повторного открытия.</p></div></li>
-        <li><span class="phase">Запланировано</span><div><h3>Универсальное построение</h3><p>Исполнять последовательности эскизов, выдавливаний, вырезов и фасок. Контрольный пример — сложная деталь с редактируемым деревом.</p></div></li>
-        <li><span class="phase">Цель</span><div><h3>KADR Studio</h3><p>Связать чтение чертежей, проверку размеров, вложенные сборки, спецификации и взрыв-схемы. Долгосрочный демонстрационный проект — двигатель V6.</p></div></li>
-      </ol>
     </section>
     <section class="section lower" id="publication">
       <div class="audit"><h2>Что проверено в Preview</h2><p class="count"><strong>550</strong> автотестов ядра прошли · 2 пропущены</p><p>Известный дефект. Диаметр окружности отверстий может быть принят за их количество. Живой ответ Qwen и полный нативный цикл для этой сборки повторно не проверялись.</p><a href="https://github.com/valeravaskin90-debug/KADR-Website/releases/tag/kadr-preview-2026.12.06">Полный отчёт и SHA-256</a></div>

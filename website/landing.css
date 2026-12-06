@@ -46,6 +46,9 @@ figure img { display: block; width: 100%; height: auto; }
 .gallery p { margin-bottom: 0; }
 .intro, .timeline p, .lower p, .setup li { color: var(--muted); }
 .timeline { list-style: none; padding: 0; margin: 24px 0 0; }
+.roadmap-art { margin-top: 24px; max-width: 1000px; border: 1px solid var(--rule); }
+.roadmap-text { margin-top: 20px; }
+.roadmap-text summary { cursor: pointer; color: var(--accent); }
 .timeline li { display: grid; grid-template-columns: minmax(128px, .26fr) minmax(0, 1fr); gap: 20px; padding: 20px 0; border-top: 1px solid var(--rule); }
 .timeline li:first-child { border-top: 2px solid var(--accent); }
 .timeline p { max-width: 70ch; margin: 8px 0 0; }

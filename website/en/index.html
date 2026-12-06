@@ -28,22 +28,28 @@
         <figcaption>Shaft and pulley · screenshot from a native KOMPAS-3D assembly check</figcaption>
       </figure>
     </section>
+    <section id="roadmap" class="section">
+      <h2>Release roadmap</h2>
+      <p class="intro">Milestones are grouped by status. Planned releases have no dates yet.</p>
+      <figure class="roadmap-art">
+        <a href="../assets/roadmap-en.png" aria-label="Enlarge development roadmap"><img src="../assets/roadmap-en.png" alt="Four stages: Preview, full KOMPAS workflow, general-purpose modeling and KADR Studio" width="1400" height="920" loading="lazy"></a>
+      </figure>
+      <details class="roadmap-text">
+        <summary>Milestone details</summary>
+        <ol class="timeline">
+        <li><span class="phase">Released</span><div><h3>Preview · December 2026</h3><p>Free Windows build. ZIP launch verified. Automated tests cover shaft previews, cancellation and revision storage.</p></div></li>
+        <li><span class="phase">Next</span><div><h3>Reliable CAD workflow</h3><p>Fix hole dimension parsing. Verify the full workflow in KOMPAS-3D, from a text request and M3D to CDW and reopening.</p></div></li>
+        <li><span class="phase">Planned</span><div><h3>General-purpose modeling</h3><p>Execute sequences of sketches, extrusions, cuts and chamfers. Validate a complex part with an editable feature tree.</p></div></li>
+        <li><span class="phase">Goal</span><div><h3>KADR Studio</h3><p>Connect drawing interpretation, dimension checks, nested assemblies, bills of materials and exploded views. A V6 engine is the long-term demonstration project.</p></div></li>
+        </ol>
+      </details>
+    </section>
     <section id="features" class="section">
       <h2>From the first dimensions to an assembly</h2>
       <div class="gallery">
         <figure><a href="../assets/shaft-reference.png"><img src="../assets/shaft-reference.png" alt="Dimensioned diagram of a 135 mm shaft with 30, 45, and 25 mm diameters" loading="lazy" width="1100" height="480"></a><figcaption><h3>Stepped shaft</h3><p>A reference case for dimension parsing. KADR shows its interpretation and waits for build confirmation.</p></figcaption></figure>
         <figure><a href="../assets/kadr-ocr-real.png"><img src="../assets/kadr-ocr-real.png" alt="KADR window with partial recognition results for a coupling drawing" loading="lazy"></a><figcaption><h3>Reading a coupling half</h3><p>An OCR experiment on drawing 371.051.003. The public Preview omits built-in OCR and PDF import.</p></figcaption></figure>
       </div>
-    </section>
-    <section id="roadmap" class="section">
-      <h2>Release roadmap</h2>
-      <p class="intro">Milestones are grouped by status. Planned releases have no dates yet.</p>
-      <ol class="timeline">
-        <li><span class="phase">Released</span><div><h3>Preview · December 2026</h3><p>Free Windows build. ZIP launch verified. Automated tests cover shaft previews, cancellation and revision storage.</p></div></li>
-        <li><span class="phase">Next</span><div><h3>Reliable CAD workflow</h3><p>Fix hole dimension parsing. Verify the full workflow in KOMPAS-3D, from a text request and M3D to CDW and reopening.</p></div></li>
-        <li><span class="phase">Planned</span><div><h3>General-purpose modeling</h3><p>Execute sequences of sketches, extrusions, cuts and chamfers. Validate a complex part with an editable feature tree.</p></div></li>
-        <li><span class="phase">Goal</span><div><h3>KADR Studio</h3><p>Connect drawing interpretation, dimension checks, nested assemblies, bills of materials and exploded views. A V6 engine is the long-term demonstration project.</p></div></li>
-      </ol>
     </section>
     <section class="section lower" id="publication">
       <div class="audit"><h2>What we verified in Preview</h2><p class="count"><strong>550</strong> core tests passed · 2 skipped</p><p>Known issue. Bolt-circle diameter can be mistaken for hole count. Live Qwen and the full native CAD workflow were not requalified for this build.</p><a href="https://github.com/valeravaskin90-debug/KADR-Website/releases/tag/kadr-preview-2026.12.06">Full report and SHA-256</a></div>
