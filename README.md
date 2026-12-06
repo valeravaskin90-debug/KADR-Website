@@ -6,6 +6,8 @@ Official bilingual static website for KADR, a proprietary local AI engineering a
 
 **[Скачать бесплатную KADR Preview для Windows x64](https://github.com/valeravaskin90-debug/KADR-Website/releases/tag/kadr-preview-2026.12.06)** · **[Официальный сайт](https://valeravaskin90-debug.github.io/KADR-Website/)**
 
+[Карта релизов](https://valeravaskin90-debug.github.io/KADR-Website/#roadmap) · [Release roadmap](https://valeravaskin90-debug.github.io/KADR-Website/en/#roadmap)
+
 KADR принимает инженерные задания на русском языке, помогает уточнять размеры и передаёт команды на построение в КОМПАС-3D. В Preview доступны интерфейс моделирования и работа с проектами. Для CAD нужен отдельно установленный КОМПАС-3D с подходящей лицензией. Для локального AI нужен Ollama с моделью `qwen3:8b`.
 
 The public repository contains the bilingual website, reviewed screenshots and Pages configuration. GitHub Releases hosts the Windows binary preview. The application source and AI weights remain private.
